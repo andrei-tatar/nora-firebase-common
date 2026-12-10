@@ -286,7 +286,7 @@ describe("updateState", () => {
   });
 
   it("should not update via prototype props", () => {
-    var BAD_JSON = JSON.parse('{"__proto__":{"polluted":true}}');
+    const BAD_JSON = JSON.parse('{"__proto__":{"polluted":true}}');
 
     const { hasChanges } = updateState(BAD_JSON, {});
 
